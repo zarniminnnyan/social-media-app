@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rebblet"
+version = "0.1.0"
+description = "A Django social media application."
+requires-python = ">=3.12,<3.13"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["Rebblet*", "rebbletapp*"]
+
+[tool.setuptools.package-data]
+rebbletapp = ["templates/**/*.html", "static/**/*"]
