@@ -4,11 +4,27 @@ import dj_database_url
 import os 
 load_dotenv()
 
+
+def _env_bool(name: str, default: bool) -> bool:
+    value = os.getenv(name)
+    if value is None:
+        return default
+
+    normalized = value.strip().lower()
+    if normalized in {"true", "1", "yes", "on"}:
+        return True
+    if normalized in {"false", "0", "no", "off"}:
+        return False
+    raise ValueError(
+        f"{name} must be a boolean value (true/false, 1/0, yes/no, on/off)"
+    )
+
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY")
-DEBUG = os.getenv("DEBUG_METHOD", False)
+DEBUG = _env_bool("DEBUG_METHOD", False)
 
-PRODUCTION=os.getenv("PRODUCTION",True)
+PRODUCTION = _env_bool("PRODUCTION", True)
 
 ALLOWED_HOSTS = ["localhost","127.0.0.1","web-production-edbde07b.up.railway.app"]
 
