@@ -5,7 +5,7 @@ Rebblet is a Django social media application for publishing posts, interacting t
 It includes server-rendered pages, a Django REST Framework post API, Cloudinary media storage, Celery email tasks, object-level permissions, and support for both SQLite and PostgreSQL.
 
 # Try Demo Live
-(https://web-production-edbde07b.up.railway.app/)
+[Try Rebblet](https://web-production-edbde07b.up.railway.app/)
 
 ## Features
 
