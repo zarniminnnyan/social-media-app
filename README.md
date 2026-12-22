@@ -23,16 +23,20 @@ It includes server-rendered pages, a Django REST Framework post API, Cloudinary 
 
 ## Tech Stack
 
-- Python 3.12
-- Django 5
-- Django REST Framework
-- Celery and Redis
-- Cloudinary
-- PostgreSQL or SQLite
-- django-guardian
-- django-unfold
-- WhiteNoise
-- Gunicorn
+<p>
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/Django-5-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django 5">
+  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework">
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/django--guardian-0D1F3C?style=for-the-badge" alt="django-guardian">
+  <img src="https://img.shields.io/badge/django--unfold-5B21B6?style=for-the-badge" alt="django-unfold">
+  <img src="https://img.shields.io/badge/WhiteNoise-FFFFFF?style=for-the-badge&logoColor=black" alt="WhiteNoise">
+  <img src="https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white" alt="Gunicorn">
+</p>
 
 ## Architecture
 
